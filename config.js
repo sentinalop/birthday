@@ -32,7 +32,7 @@ window.BIRTHDAY_CONFIG = {
   /* ── 3. Birthday home screen ───────────────────────────────────────── */
   birthday: {
     date: "",               // "YYYY-MM-DD", for example "2026-12-14". Leave "" to hide it.
-    heading: "Happy Birthday, {name}! 🎂",
+    heading: "Happy Birthday, {Maithuu}! 🎂",
     subheading: "Today is all about you.",
     message: "I made you a tiny world. Blow out your candles, then come and explore it with me, {nickname}.",
     wishMessage: "Wish made! I hope it comes true ✨",
