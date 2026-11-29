@@ -1,0 +1,3 @@
+Copy your pictures into this folder (jpg, png or webp).
+Then open config.js and write the file name, for example:  src: "photos/beach.jpg"
+Tip: resize very large phone photos to about 1600px wide so the site stays fast.
