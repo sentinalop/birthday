@@ -182,7 +182,7 @@ window.BIRTHDAY_CONFIG = {
   finalSurprise: {
     title: "One last thing, {nickname}…",
     paragraphs: [
-      "You walked through every memory, game and song. Here is the real gift: [your surprise, a date, a trip, a present or a promise].",
+      "You walked through every memory, game and song.",
       "Happy birthday. I love you so, so much. 💗",
     ],
     photo: { src: "photos/02-back-to-back.jpg", caption: "Us, always", focus: "50% 70%" },
