@@ -1,2 +1,0 @@
-Copy your MP3 files into this folder.
-Then open config.js and update the songs list, for example:  file: "music/our-song.mp3"
